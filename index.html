@@ -5,68 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO -->
-    <title>Кинезитерапия в Новосибирске — Александр Кинжибалов | Основы Здоровья</title>
-    <meta name="description" content="Центр телесного здоровья. Кинезитерапия, висцеральный массаж, звукотерапия, кунг-фу и цигун. Восстановление тела через движение, дыхание и звук.">
-    <meta name="keywords" content="кинезитерапия Новосибирск, восстановление после боли в спине, массаж Новосибирск, звукотерапия, тибетские чаши, цигун, кунг-фу">
-    <meta name="author" content="Александр Кинжибалов">
+    <title>Центр телесного здоровья «Основы Здоровья» | Новосибирск</title>
+    <meta name="description" content="Центр здоровья в Новосибирске. Кинезитерапия, висцеральный массаж, звукотерапия. Наша основа — традиционные практики кунг-фу и цигун.">
+    <meta name="keywords" content="кинезитерапия, массаж, звукотерапия, тибетские чаши, цигун, кунг-фу, Новосибирск, школа кунг-фу">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://osnovy-zdorovya.ru/">
 
-    <!-- Подтверждение Яндекс.Вебмастера -->
-    <meta name="yandex-verification" content="77349a21bf26116e" />
+    <!-- Фавикон -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="ru_RU">
-    <meta property="og:title" content="Центр «Основы Здоровья» в Новосибирске">
-    <meta property="og:description" content="Команда профессионалов: кинезитерапия, висцеральный массаж, звукотерапия, групповые практики.">
-    <meta property="og:url" content="https://osnovy-zdorovya.ru/">
-    <meta property="og:site_name" content="Основы Здоровья">
-    <meta property="og:image" content="https://osnovy-zdorovya.ru/images/alexander.jpg">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="images/alexander.jpg">
-
-    <!-- Schema.org: LocalBusiness -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Центр телесного здоровья «Основы Здоровья»",
-      "description": "Кинезитерапия, висцеральный массаж, звукотерапия, ароматерапия, кунг-фу и цигун.",
-      "url": "https://osnovy-zdorovya.ru/",
-      "image": "https://osnovy-zdorovya.ru/images/alexander.jpg",
-      "priceRange": "1000-7000 ₽",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "ул. Дуси Ковальчук, д. 272/2, офис 35",
-        "addressLocality": "Новосибирск",
-        "addressRegion": "Новосибирская область",
-        "postalCode": "630096",
-        "addressCountry": "RU"
-      },
-      "founder": {
-        "@type": "Person",
-        "name": "Александр Кинжибалов"
-      }
-    }
-    </script>
+    <meta property="og:title" content="Центр телесного здоровья «Основы Здоровья»">
+    <meta property="og:description" content="Движение, звук, прикосновение. Наша основа — традиции кунг-фу и цигун.">
+    <meta property="og:image" content="https://osnovy-zdorovya.ru/images/logo.png">
 
     <!-- Шрифты -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-
-    <!-- Yandex.Metrika counter -->
-    <script type="text/javascript">
-        (function(m,e,t,r,i,k,a){
-            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-            m[i].l=1*new Date();
-            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113087310', 'ym');
-
-        ym(113087310, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-    </script>
-    <noscript><div><img src="https://mc.yandex.ru/watch/113087310" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 
     <style>
         :root {
@@ -102,15 +59,22 @@
         section { padding: 40px 0; border-bottom: 1px solid rgba(0,0,0,0.05); }
         section:last-of-type { border-bottom: none; }
 
+        /* Hero-блок с логотипом вместо текста */
         .hero {
             background-color: var(--base-sand);
             text-align: center;
-            padding: 60px 20px;
+            padding: 50px 20px;
             border-radius: 0 0 20px 20px;
             margin-bottom: 20px;
         }
 
-        .hero h1 { font-size: 2rem; margin-bottom: 15px; color: var(--primary-brown); }
+        .hero-logo {
+            max-width: 350px;
+            width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
         .hero p { font-size: 1.1rem; margin-bottom: 25px; color: var(--text-dark); }
 
         .btn {
@@ -128,82 +92,30 @@
         }
 
         .btn:hover { background-color: var(--primary-brown); }
-        
         .btn-secondary { background-color: var(--accent-olive); }
         .btn-secondary:hover { background-color: #55633e; }
 
-        ul { list-style: none; }
-        ul li { padding: 8px 0; position: relative; padding-left: 20px; }
-        ul li::before {
-            content: "•";
-            color: var(--accent-olive);
-            font-weight: bold;
-            position: absolute;
-            left: 0;
-        }
-
-        .card {
+        /* Блок истории и корней */
+        .history-block {
             background: #fff;
-            padding: 20px;
+            padding: 30px;
             border-radius: 12px;
-            margin-bottom: 15px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-            border-left: 4px solid var(--accent-olive);
-        }
-
-        .warning {
-            background-color: #FFF3E0;
-            padding: 10px 15px;
-            border-radius: 6px;
-            font-size: 0.9rem;
-            color: var(--primary-terra);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+            border-left: 6px solid var(--primary-brown);
             margin-top: 10px;
         }
-
-        .price-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
-        .price-table th, .price-table td {
-            padding: 12px;
-            text-align: left;
-            border-bottom: 1px solid var(--base-greige);
-        }
-        .price-table th { background-color: var(--base-sand); font-weight: 600; color: var(--highlight-black); }
-
-        .faq-item { margin-bottom: 20px; }
-        .faq-item strong { display: block; margin-bottom: 5px; color: var(--primary-brown); }
-
-        .form-group { margin-bottom: 15px; text-align: left; }
-        .form-group label { display: block; margin-bottom: 5px; font-weight: 600; font-size: 0.95rem; }
-        .form-group input,
-        .form-group select,
-        .form-group textarea {
-            width: 100%;
-            padding: 12px;
-            border: 1px solid var(--base-greige);
-            border-radius: 8px;
-            font-family: 'Inter', sans-serif;
-            font-size: 1rem;
-            background: #fff;
-        }
-        .form-group input:focus,
-        .form-group select:focus,
-        .form-group textarea:focus {
-            outline: none;
-            border-color: var(--accent-olive);
-        }
-        .form-group textarea { resize: vertical; min-height: 80px; }
-
-        .about-block { display: flex; gap: 25px; align-items: flex-start; flex-wrap: wrap; }
-        .about-text { flex: 1; min-width: 260px; }
-        .about-photo { flex: 0 0 220px; text-align: center; }
-        .about-photo img {
-            width: 100%;
-            max-width: 220px;
-            border-radius: 12px;
-            box-shadow: 0 4px 16px rgba(0,0,0,0.12);
-            object-fit: cover;
+        
+        .history-block p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+            color: #444;
         }
 
-        /* Стили для блока специалистов */
+        .history-block p:last-of-type {
+            margin-bottom: 0;
+        }
+
+        /* Сетка специалистов */
         .team-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -236,19 +148,8 @@
             justify-content: space-between;
         }
 
-        .team-info h3 {
-            font-family: 'Playfair Display', serif;
-            color: var(--primary-brown);
-            margin-bottom: 10px;
-            font-size: 1.4rem;
-        }
-
-        .team-info p {
-            font-size: 0.9rem;
-            color: #666;
-            margin-bottom: 20px;
-            flex-grow: 1;
-        }
+        .team-info h3 { color: var(--primary-brown); margin-bottom: 10px; font-size: 1.4rem; }
+        .team-info p { font-size: 0.9rem; color: #666; margin-bottom: 20px; flex-grow: 1; }
 
         .btn-small {
             display: inline-block;
@@ -262,21 +163,7 @@
             transition: all 0.3s ease;
         }
 
-        .btn-small:hover {
-            background-color: var(--primary-terra);
-            color: #fff;
-        }
-
-        .contact-buttons {
-            display: flex;
-            gap: 15px;
-            flex-wrap: wrap;
-            justify-content: center;
-            margin-top: 20px;
-        }
-        .contact-buttons .btn { flex: 1; text-align: center; min-width: 140px; }
-
-        .contact-info { text-align: center; margin-top: 20px; font-size: 0.95rem; color: #666; }
+        .btn-small:hover { background-color: var(--primary-terra); color: #fff; }
 
         footer {
             text-align: center;
@@ -289,252 +176,99 @@
         }
 
         @media (max-width: 600px) {
-            .about-block { flex-direction: column-reverse; align-items: center; }
-            .about-photo { flex: none; margin-bottom: 20px; }
-            .hero h1 { font-size: 1.6rem; }
-            .hero p { font-size: 1rem; }
-            .price-table th, .price-table td { padding: 8px; font-size: 0.9rem; }
-            .contact-buttons { flex-direction: column; }
-            .btn { width: 100%; text-align: center; }
+            .hero-logo { max-width: 250px; }
             .team-card img { height: 220px; }
         }
     </style>
 </head>
 <body>
 
+    <!-- Hero-блок (Только логотип и кнопка) -->
     <div class="hero">
         <div class="container">
-            <h1>Основы Здоровья</h1>
-            <p>Центр восстановления тела через движение, дыхание и звук</p>
-            <p style="font-size: 0.95rem; color: #555;">Работаем с причиной боли, а не с симптомом.</p>
-            <a href="#zapis" class="btn">Записаться на сеанс</a>
+            <!-- Логотип -->
+            <img src="images/logo.png" alt="Основы Здоровья" class="hero-logo">
+            <p>Центр телесного здоровья. Движение. Звук. Прикосновение.</p>
+            <a href="#team" class="btn">Выбрать специалиста</a>
         </div>
     </div>
 
     <div class="container">
 
+        <!-- НОВЫЙ БЛОК: Личная история и наши корни -->
         <section>
-            <h2>Знакомо?</h2>
-            <ul>
-                <li>Боль в спине, пояснице или тазу</li>
-                <li>Скованность по утрам, трудно разогнуться</li>
-                <li>Хруст и дискомфорт в суставах</li>
-                <li>Чувство тяжести в ногах, отёки</li>
-                <li>Хроническая усталость и напряжение</li>
-            </ul>
-            <p style="margin-top: 15px; font-style: italic; color: var(--primary-brown);">Это не «возраст» и не «норма». Это сигнал, что тело просит помощи.</p>
-        </section>
-
-        <section>
-            <h2>Что такое «Основы здоровья»?</h2>
-            <p style="margin-bottom: 15px;">Это авторская программа системной работы с телом. Мы не «разминаем» симптом, а ищем и устраняем причину боли и ограничений.</p>
-            <ul>
-                <li>Диагностика и выявление слабых звеньев</li>
-                <li>Мягкая ручная коррекция мышц и фасций</li>
-                <li>Обучение диафрагмальному дыханию</li>
-                <li>Индивидуальный комплекс упражнений для дома</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Дополнительные методы</h2>
-            <div class="card">
-                <h3>Аппарат низкочастотной миостимуляции</h3>
-                <p>Помогает «разбудить» ослабленные мышцы и снять глубокий спазм там, где руки не достают.</p>
-                <div class="warning">⚠️ Имеются противопоказания: кардиостимулятор, онкология, тромбозы, беременность.</div>
-            </div>
-            <div class="card">
-                <h3>Шведская стенка с грузоблоком</h3>
-                <p>Для восстановительных упражнений и безопасной работы с мышцами-стабилизаторами.</p>
-            </div>
-        </section>
-
-        <section>
-            <h2>Как проходит работа</h2>
-            <ul>
-                <li><strong>Диагностика</strong> — выявление причин дискомфорта</li>
-                <li><strong>Коррекция</strong> — мягкая работа с телом без боли и хруста</li>
-                <li><strong>Дыхание</strong> — снятие напряжения через диафрагмальное дыхание</li>
-                <li><strong>Закрепление</strong> — домашний комплекс и контрольный сеанс</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Основатель центра</h2>
-            <div class="about-block">
-                <div class="about-text">
-                    <p style="margin-bottom: 15px;"><strong>Александр Кинжибалов</strong> — основатель, специалист по кинезитерапии и двигательным практикам.</p>
-                    <ul>
-                        <li>14 лет практики в массаже и восстановительной терапии</li>
-                        <li>9 лет инструкторской работы (кунг-фу, цигун)</li>
-                        <li>Профессиональная переподготовка по кинезитерапии (400 часов)</li>
-                        <li>Обучение по адаптивной физической культуре</li>
-                    </ul>
-                    <p style="margin-top: 15px;">Работаю с причиной боли, а не с симптомом. Помогаю вернуть телу лёгкость через движение, дыхание и осознанный подход.</p>
-                </div>
-                <div class="about-photo">
-                    <img src="images/alexander.jpg" alt="Александр Кинжибалов — специалист по кинезитерапии">
+            <h2>Личная история и наши корни</h2>
+            <div class="history-block">
+                <p><strong>Мой подход к здоровью сформировался не на пустом месте.</strong> Всё началось с практик Школы кунг-фу «Ной Конг Лам За Куэн». Именно там я получил знания о том, как работает тело, как течёт энергия и почему движение — это жизнь.</p>
+                <p>Кунг-фу и цигун стали для меня тем самым <strong>фундаментом</strong>, на который я опираюсь в своей работе каждый день. Это не просто боевое искусство, это система воспитания тела и духа, которая учит чувствовать себя и восстанавливаться изнутри.</p>
+                <p>Если вы чувствуете, что вам не хватает энергии, хотите укрепить тело и научиться дышать правильно — я от всей души рекомендую начать с этих практик.</p>
+                <div style="text-align: center; margin-top: 20px;">
+                    <a href="https://lamgiaquyen.ru/" class="btn btn-secondary">Узнать о Школе кунг-фу</a>
                 </div>
             </div>
         </section>
 
-        <!-- БЛОК: НАША КОМАНДА -->
-        <section>
+        <!-- Блок специалистов -->
+        <section id="team">
             <h2>Наша команда</h2>
-            <p style="margin-bottom: 10px;">В нашем центре работают мастера с профильным образованием. Каждый отвечает за своё направление.</p>
+            <p style="margin-bottom: 10px;">Каждый из нас — эксперт в своём деле. Выберите специалиста, чтобы узнать подробнее.</p>
             
             <div class="team-grid">
-                <!-- Карточка Павла -->
+                <!-- Александр -->
                 <div class="team-card">
-                    <img src="images/pavel.jpg" alt="Павел — висцеральный массаж">
+                    <img src="images/alexander.jpg" alt="Александр Кинжибалов">
+                    <div class="team-info">
+                        <h3>Александр</h3>
+                        <p>Основатель. Кинезитерапия, коррекция паттернов движения.</p>
+                        <a href="alexander.html" class="btn-small">Подробнее и запись</a>
+                    </div>
+                </div>
+
+                <!-- Павел -->
+                <div class="team-card">
+                    <img src="images/pavel.jpg" alt="Павел">
                     <div class="team-info">
                         <h3>Павел</h3>
-                        <p>Висцеральный массаж по методу Огулова, классические и СПА-техники.</p>
+                        <p>Висцеральный массаж, классика, СПА-техники.</p>
                         <a href="pavel.html" class="btn-small">Подробнее и запись</a>
                     </div>
                 </div>
 
-                <!-- Карточка Натальи -->
+                <!-- Наталья -->
                 <div class="team-card">
-                    <img src="images/natalya.jpg" alt="Наталья — ароматерапевт и звукотерапевт">
+                    <img src="images/natalya.jpg" alt="Наталья Лозюк">
                     <div class="team-info">
                         <h3>Наталья</h3>
-                        <p>Клинический ароматерапевт, звукотерапевт. Глубокие техники релаксации и работа с фасциями.</p>
+                        <p>Ароматерапевт, звукотерапевт. Расслабление и работа с фасциями.</p>
                         <a href="natalya.html" class="btn-small">Подробнее и запись</a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- БЛОК: ГРУППОВЫЕ ЗАНЯТИЯ И ШКОЛА -->
+        <!-- Блок направлений -->
         <section>
-            <h2>Школа и групповые практики</h2>
-            <p style="margin-bottom: 20px;">Помимо индивидуальной работы, мы проводим групповые занятия. Это способ укрепить тело, освоить традиционные практики и найти единомышленников.</p>
-            
-            <div class="team-grid">
-                <!-- Карточка Школы кунг-фу -->
-                <div class="team-card" style="border-left: 4px solid var(--primary-terra);">
-                    <div class="team-info" style="padding: 25px 20px;">
-                        <h3>Школа кунг-фу</h3>
-                        <p style="margin-bottom: 15px;">Традиционное гунфу с южно-китайскими корнями. Линия преемственности от патриарха Лам Кхань Тханя.</p>
-                        <p style="font-size: 0.85rem; color: #888; margin-bottom: 15px;">📍 Главный филиал: ул. Ватутина, 17</p>
-                        <a href="school.html" class="btn-small">Подробнее о школе</a>
-                    </div>
-                </div>
-
-                <!-- Карточка Цигун -->
-                <div class="team-card" style="border-left: 4px solid var(--accent-olive);">
-                    <div class="team-info" style="padding: 25px 20px;">
-                        <h3>Утренний Цигун</h3>
-                        <p style="margin-bottom: 15px;">Дыхательная гимнастика для восстановления энергии и снятия стресса. Набор в группу.</p>
-                        <p style="font-size: 0.85rem; color: #888; margin-bottom: 15px;">📍 ул. Дуси Ковальчук, 272/2</p>
-                        <a href="school.html#qigong" class="btn-small">Записаться в группу</a>
-                    </div>
-                </div>
-            </div>
+            <h2>Наши направления</h2>
+            <ul>
+                <li><strong>Кинезитерапия:</strong> Работа с движением, мануально-мышечное тестирование.</li>
+                <li><strong>Висцеральный массаж:</strong> Глубокая проработка внутренних органов (метод Огулова).</li>
+                <li><strong>Звукотерапия:</strong> Тибетские чаши и глубокое расслабление нервной системы.</li>
+                <li><strong>Ароматерапия:</strong> Клинический подход к эфирным маслам и AromaTouch.</li>
+            </ul>
         </section>
 
-        <!-- БЛОК: ССЫЛКА НА ОБРАЗОВАНИЕ -->
+        <!-- Ссылка на документы -->
         <section style="text-align: center; background: #fff; padding: 30px; border-radius: 12px; border: 1px dashed var(--primary-brown);">
             <h2 style="border: none;">Доверие подтверждается документами</h2>
-            <p style="margin-bottom: 15px;">Мы работаем легально и профессионально. Ознакомьтесь с дипломами и сертификатами нашей команды.</p>
+            <p style="margin-bottom: 15px;">Ознакомьтесь с дипломами и сертификатами нашей команды.</p>
             <a href="documents.html" class="btn btn-secondary" style="width: auto;">📄 Посмотреть образование</a>
         </section>
 
-        <section>
-            <h2>Форматы участия (Александр)</h2>
-            <table class="price-table">
-                <thead>
-                    <tr>
-                        <th>Формат</th>
-                        <th>Стоимость</th>
-                        <th>Цена за сеанс</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Разовый сеанс (1 час)</td>
-                        <td>3 500 ₽</td>
-                        <td>3 500 ₽</td>
-                    </tr>
-                    <tr>
-                        <td>Базовый курс (4 сеанса)</td>
-                        <td>10 000 ₽</td>
-                        <td>2 500 ₽</td>
-                    </tr>
-                    <tr>
-                        <td>Полный курс (5 сеансов)</td>
-                        <td>12 500 ₽</td>
-                        <td>2 500 ₽</td>
-                    </tr>
-                </tbody>
-            </table>
-            <p style="font-size: 0.9rem; color: #666;">Контрольный сеанс — это поддерживающий визит через 1–2 недели после курса.</p>
-        </section>
-
-        <section>
-            <h2>Частые вопросы</h2>
-            <div class="faq-item">
-                <strong>Это медицинская услуга?</strong>
-                <p>Нет. Программа является физкультурно-оздоровительной. При наличии острых состояний рекомендую сначала проконсультироваться с врачом.</p>
-            </div>
-            <div class="faq-item">
-                <strong>Сколько нужно сеансов?</strong>
-                <p>Базовый курс — 4 сеанса. Для стойкого результата рекомендую полный курс из 5 сеансов с контрольным визитом.</p>
-            </div>
-        </section>
-
-        <section id="zapis">
-            <h2>Записаться на сеанс (к Александру)</h2>
-            <p style="margin-bottom: 20px;">Заполните форму — я свяжусь с вами, чтобы подтвердить запись.</p>
-
-            <form action="https://formspree.io/f/xeaojpww" method="POST" onsubmit="ym(113087310, 'reachGoal', 'form_submit'); return true;">
-                <div class="form-group">
-                    <label for="name">Ваше имя *</label>
-                    <input type="text" id="name" name="name" required placeholder="Как к вам обращаться">
-                </div>
-                <div class="form-group">
-                    <label for="phone">Телефон *</label>
-                    <input type="tel" id="phone" name="phone" required placeholder="+7 (___) ___-__-__">
-                </div>
-                <div class="form-group">
-                    <label for="problem">Что беспокоит?</label>
-                    <select id="problem" name="problem">
-                        <option value="">Выберите вариант</option>
-                        <option value="Боль в спине">Боль в спине</option>
-                        <option value="Боль в шее">Боль в шее</option>
-                        <option value="Боль в суставах">Боль в суставах</option>
-                        <option value="Скованность по утрам">Скованность по утрам</option>
-                        <option value="Другое">Другое</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label for="time">Удобное время</label>
-                    <select id="time" name="time">
-                        <option value="">Выберите вариант</option>
-                        <option value="Утро (9:00–12:00)">Утро (9:00–12:00)</option>
-                        <option value="День (12:00–17:00)">День (12:00–17:00)</option>
-                        <option value="Вечер (17:00–21:00)">Вечер (17:00–21:00)</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label for="comment">Комментарий (необязательно)</label>
-                    <textarea id="comment" name="comment" placeholder="Дополнительная информация"></textarea>
-                </div>
-                <button type="submit" class="btn" style="width: 100%;">Отправить заявку</button>
-            </form>
-        </section>
-
+        <!-- Контакты -->
         <section style="text-align: center;">
-            <h2>Или напишите напрямую</h2>
-            <div class="contact-buttons">
-                <a href="tg://resolve?domain=massage_a_v" class="btn" onclick="ym(113087310, 'reachGoal', 'click_telegram');">Telegram</a>
-                <a href="https://max.ru/u/f9LHodD0cOJR0BOIYBFyR2_Sy-3_UK7ZPYW1_rjOJ2NnG6Dl6gP0JmASjBw" class="btn btn-secondary" onclick="ym(113087310, 'reachGoal', 'click_max');">MAX</a>
-            </div>
-            <div class="contact-info">
-                <p>📍 г. Новосибирск, ул. Дуси Ковальчук, д. 272/2, офис 35</p>
-                <p style="margin-top: 10px; font-size: 0.9rem;">Telegram: <strong>@massage_a_v</strong></p>
-            </div>
+            <h2>Как нас найти</h2>
+            <p style="margin-top: 10px;">📍 г. Новосибирск, ул. Дуси Ковальчук, д. 272/2, офис 35</p>
+            <p style="margin-top: 10px;">Telegram: <strong>@massage_a_v</strong></p>
         </section>
 
     </div>
