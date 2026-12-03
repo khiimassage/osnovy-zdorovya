@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Александр Кинжибалов — Кинезитерапия | Основы Здоровья</title>
+    <meta name="description" content="Александр Кинжибалов — основатель центра, специалист по кинезитерапии. 14 лет практики. Мануально-мышечное тестирование, коррекция паттернов.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --base-sand: #E8DCC8; --base-greige: #D6CEC3; --primary-terra: #C05A3E;
+            --primary-brown: #A06B4A; --accent-olive: #6B7C4F; --bg-light: #F9F7F2; --text-dark: #3A3A3A;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; color: var(--text-dark); background-color: var(--bg-light); line-height: 1.6; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; color: #2C2C2C; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        
+        .header { background-color: var(--base-sand); padding: 15px 20px; border-radius: 0 0 20px 20px; margin-bottom: 30px; }
+        .header .container { display: flex; justify-content: space-between; align-items: center; padding: 0; }
+        .back-link { color: var(--primary-brown); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+        
+        .specialist-hero { display: flex; gap: 30px; align-items: flex-start; margin-bottom: 40px; }
+        .specialist-photo { flex: 0 0 300px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,0.1); }
+        .specialist-photo img { width: 100%; height: auto; display: block; }
+        .specialist-info { flex: 1; }
+        .specialist-info h1 { font-size: 2rem; margin-bottom: 10px; color: var(--primary-brown); }
+        .specialist-info .specialty { font-size: 1.1rem; font-weight: 600; color: var(--accent-olive); margin-bottom: 20px; }
+        .quote { font-style: italic; border-left: 3px solid var(--primary-terra); padding-left: 15px; margin: 20px 0; color: #555; font-size: 0.95rem; }
+        
+        section { margin-bottom: 40px; }
+        h2 { font-size: 1.5rem; color: var(--primary-brown); border-bottom: 1px solid var(--base-greige); padding-bottom: 5px; margin-bottom: 15px; }
+        
+        ul { list-style: none; }
+        ul li { padding: 6px 0; position: relative; padding-left: 20px; }
+        ul li::before { content: "•"; color: var(--accent-olive); font-weight: bold; position: absolute; left: 0; }
+        
+        .price-table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 0.95rem; }
+        .price-table th, .price-table td { padding: 10px; text-align: left; border-bottom: 1px solid var(--base-greige); }
+        .price-table th { background-color: var(--base-sand); font-weight: 600; }
+        
+        .form-block { background: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); margin-top: 20px; }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: 600; font-size: 0.95rem; }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px; border: 1px solid var(--base-greige); border-radius: 8px; font-family: 'Inter', sans-serif; font-size: 1rem; }
+        .form-group textarea { resize: vertical; min-height: 80px; }
+        
+        .btn { display: inline-block; background-color: var(--primary-terra); color: #fff; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; border: none; cursor: pointer; width: 100%; text-align: center; font-size: 1rem; transition: background 0.3s; }
+        .btn:hover { background-color: var(--primary-brown); }
+        
+        footer { text-align: center; padding: 30px 20px; font-size: 0.85rem; color: #999; background-color: var(--base-greige); margin-top: 40px; border-radius: 20px 20px 0 0; }
+
+        @media (max-width: 700px) {
+            .specialist-hero { flex-direction: column; align-items: center; text-align: center; }
+            .specialist-photo { flex: none; width: 100%; max-width: 300px; }
+            .quote { text-align: left; }
+            ul li { text-align: left; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="container">
+            <a href="index.html" class="back-link">← На главную</a>
+            <span style="font-family: 'Playfair Display'; font-weight: 700; color: var(--primary-brown);">Основы Здоровья</span>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="specialist-hero">
+            <div class="specialist-photo">
+                <img src="images/alexander.jpg" alt="Александр Кинжибалов">
+            </div>
+            <div class="specialist-info">
+                <h1>Александр Кинжибалов</h1>
+                <p class="specialty">Основатель центра • Кинезитерапевт • Инструктор</p>
+                <p>Специалист по кинезитерапии и двигательным практикам. Работаю с причиной боли, а не с симптомом. Помогаю вернуть телу лёгкость через движение, дыхание и осознанный подход.</p>
+                <div class="quote">
+                    «14 лет практики в массаже и восстановительной терапии. 9 лет инструкторской работы (кунг-фу, цигун). Профессиональная переподготовка по кинезитерапии (400 часов)».
+                </div>
+            </div>
+        </div>
+
+        <section>
+            <h2>Как проходит работа</h2>
+            <ul>
+                <li><strong>Диагностика</strong> — выявление причин дискомфорта</li>
+                <li><strong>Коррекция</strong> — мягкая работа с телом без боли и хруста</li>
+                <li><strong>Дыхание</strong> — снятие напряжения через диафрагмальное дыхание</li>
+                <li><strong>Закрепление</strong> — домашний комплекс и контрольный сеанс</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Дополнительные методы</h2>
+            <div style="background: #fff; padding: 20px; border-radius: 12px; border-left: 4px solid var(--accent-olive); margin-bottom: 15px;">
+                <h3 style="font-size: 1.2rem; margin-bottom: 10px;">Аппарат низкочастотной миостимуляции</h3>
+                <p>Помогает «разбудить» ослабленные мышцы и снять глубокий спазм там, где руки не достают.</p>
+                <p style="color: var(--primary-terra); font-size: 0.9rem; margin-top: 10px;">⚠️ Имеются противопоказания: кардиостимулятор, онкология, тромбозы, беременность.</p>
+            </div>
+            <div style="background: #fff; padding: 20px; border-radius: 12px; border-left: 4px solid var(--accent-olive);">
+                <h3 style="font-size: 1.2rem; margin-bottom: 10px;">Шведская стенка с грузоблоком</h3>
+                <p>Для восстановительных упражнений и безопасной работы с мышцами-стабилизаторами.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Форматы участия и цены</h2>
+            <table class="price-table">
+                <thead>
+                    <tr><th>Формат</th><th>Стоимость</th><th>Цена за сеанс</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Разовый сеанс (1 час)</td><td>3 500 ₽</td><td>3 500 ₽</td></tr>
+                    <tr><td>Базовый курс (4 сеанса)</td><td>10 000 ₽</td><td>2 500 ₽</td></tr>
+                    <tr><td>Полный курс (5 сеансов)</td><td>12 500 ₽</td><td>2 500 ₽</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="form-block">
+            <h2 style="border: none; margin-bottom: 10px;">Записаться к Александру</h2>
+            <p style="margin-bottom: 20px; font-size: 0.95rem;">Заполните форму — я свяжусь с вами, чтобы подтвердить запись.</p>
+            
+            <form action="https://formspree.io/f/xeaojpww" method="POST">
+                <div class="form-group">
+                    <label for="name">Ваше имя *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="problem">Что беспокоит?</label>
+                    <select id="problem" name="problem">
+                        <option value="Боль в спине">Боль в спине</option>
+                        <option value="Боль в шее">Боль в шее</option>
+                        <option value="Боль в суставах">Боль в суставах</option>
+                        <option value="Скованность по утрам">Скованность по утрам</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn">Отправить заявку</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 Основы Здоровья. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
