@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Образование и документы | Основы Здоровья</title>
+    <meta name="description" content="Дипломы и сертификаты специалистов центра «Основы Здоровья». Подтверждение квалификации.">
+    <link rel="icon" type="image/jpeg" href="images/alexander.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --base-sand: #E8DCC8;
+            --base-greige: #D6CEC3;
+            --primary-terra: #C05A3E;
+            --primary-brown: #A06B4A;
+            --accent-olive: #6B7C4F;
+            --bg-light: #F9F7F2;
+            --text-dark: #3A3A3A;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; color: var(--text-dark); background-color: var(--bg-light); line-height: 1.6; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; color: #2C2C2C; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+        
+        .header { background-color: var(--base-sand); padding: 15px 20px; border-radius: 0 0 20px 20px; margin-bottom: 30px; }
+        .header .container { display: flex; justify-content: space-between; align-items: center; padding: 0; max-width: 1000px; }
+        .back-link { color: var(--primary-brown); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+        
+        .hero { text-align: center; margin-bottom: 40px; }
+        .hero h1 { font-size: 2.2rem; color: var(--primary-brown); margin-bottom: 15px; }
+        .hero p { font-size: 1.1rem; color: #555; max-width: 700px; margin: 0 auto; }
+        
+        section { margin-bottom: 50px; }
+        h2 { font-size: 1.6rem; color: var(--primary-brown); border-bottom: 1px solid var(--base-greige); padding-bottom: 10px; margin-bottom: 20px; text-align: center; }
+        
+        /* Сетка для документов */
+        .docs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .doc-card {
+            background: #fff;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .doc-card:hover { transform: translateY(-5px); }
+
+        .doc-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            cursor: pointer;
+            border: 1px solid #eee;
+        }
+
+        .doc-card h3 { font-size: 1.2rem; margin: 15px 0 5px; color: var(--primary-brown); font-family: 'Inter', sans-serif; }
+        .doc-card p { font-size: 0.9rem; color: #666; }
+
+        .gallery-hint {
+            display: block;
+            margin-top: 10px;
+            font-size: 0.85rem;
+            color: var(--primary-terra);
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .gallery-hint:hover { text-decoration: underline; }
+
+        /* Лайтбокс (модальное окно для просмотра) */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.9);
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        
+        .lightbox-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 85vh;
+        }
+
+        .lightbox img {
+            max-width: 100%;
+            max-height: 85vh;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(255,255,255,0.2);
+            object-fit: contain;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: #fff;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 1010;
+        }
+
+        /* Кнопки навигации (стрелочки) */
+        .nav-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            border: none;
+            font-size: 40px;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background 0.3s;
+            z-index: 1005;
+        }
+        .nav-btn:hover { background: rgba(255, 255, 255, 0.4); }
+        #prev-btn { left: 20px; }
+        #next-btn { right: 20px; }
+
+        /* Счетчик страниц */
+        .page-counter {
+            color: #fff;
+            margin-top: 15px;
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+
+        footer { text-align: center; padding: 30px 20px; font-size: 0.85rem; color: #999; background-color: var(--base-greige); margin-top: 40px; border-radius: 20px 20px 0 0; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="container">
+            <a href="index.html" class="back-link">← На главную</a>
+            <span style="font-family: 'Playfair Display'; font-weight: 700; color: var(--primary-brown);">Основы Здоровья</span>
+        </div>
+    </div>
+
+    <div class="container">
+        
+        <div class="hero">
+            <h1>Образование и квалификация</h1>
+            <p>Мы гордимся своим образованием и постоянно повышаем квалификацию. Здесь вы можете ознакомиться с дипломами и сертификатами наших специалистов.</p>
+        </div>
+
+        <section>
+            <h2>Наши специалисты</h2>
+            <div class="docs-grid">
+                
+                <!-- Документ Александра (Пример, если будете добавлять) -->
+                <div class="doc-card">
+                    <img src="images/docs/alexander-doc-1.jpg" alt="Диплом Александра" onclick="openGallery(['images/docs/alexander-doc-1.jpg'], 0)" onerror="this.src='images/alexander.jpg'">
+                    <h3>Александр Кинжибалов</h3>
+                    <p>Кинезитерапия, двигательные практики</p>
+                </div>
+
+                <!-- Документ Павла (Пример, если будете добавлять) -->
+                <div class="doc-card">
+                    <img src="images/docs/pavel-doc-1.jpg" alt="Диплом Павла" onclick="openGallery(['images/docs/pavel-doc-1.jpg'], 0)" onerror="this.src='images/pavel.jpg'">
+                    <h3>Павел</h3>
+                    <p>Висцеральный массаж (метод Огулова)</p>
+                </div>
+
+                <!-- Документ Натальи (С каруселью) -->
+                <div class="doc-card">
+                    <!-- Обложка на сайте -->
+                    <img src="images/docs/natalya-doc.jpg" alt="Диплом Натальи" onclick="openGallery(['images/docs/natalya-doc-1.jpg', 'images/docs/natalya-doc-2.jpg', 'images/docs/natalya-doc-3.jpg'], 0)">
+                    <h3>Наталья Лозюк</h3>
+                    <p>Клиническая ароматерапия</p>
+                    <!-- Кнопка открытия карусели -->
+                    <span class="gallery-hint" onclick="openGallery(['images/docs/natalya-doc-1.jpg', 'images/docs/natalya-doc-2.jpg', 'images/docs/natalya-doc-3.jpg'], 0)">
+                        📂 Посмотреть все страницы (3)
+                    </span>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Модальное окно для просмотра документов -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn" onclick="closeLightbox()">&times;</span>
+        <div class="lightbox-content">
+            <button id="prev-btn" class="nav-btn" onclick="changeImage(-1)">&#10094;</button>
+            <img id="lightbox-img" src="" alt="Документ">
+            <button id="next-btn" class="nav-btn" onclick="changeImage(1)">&#10095;</button>
+        </div>
+        <div id="page-counter" class="page-counter"></div>
+    </div>
+
+    <script>
+        let currentImages = [];
+        let currentIndex = 0;
+
+        function openGallery(images, index) {
+            currentImages = images;
+            currentIndex = index;
+            document.getElementById('lightbox').style.display = 'flex';
+            updateLightbox();
+        }
+
+        function updateLightbox() {
+            document.getElementById('lightbox-img').src = currentImages[currentIndex];
+            
+            // Счетчик страниц
+            const counter = document.getElementById('page-counter');
+            if (currentImages.length > 1) {
+                counter.innerText = `Страница ${currentIndex + 1} из ${currentImages.length}`;
+                document.getElementById('prev-btn').style.display = 'block';
+                document.getElementById('next-btn').style.display = 'block';
+            } else {
+                counter.innerText = '';
+                document.getElementById('prev-btn').style.display = 'none';
+                document.getElementById('next-btn').style.display = 'none';
+            }
+        }
+
+        function changeImage(step) {
+            currentIndex += step;
+            if (currentIndex < 0) currentIndex = currentImages.length - 1;
+            if (currentIndex >= currentImages.length) currentIndex = 0;
+            updateLightbox();
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').style.display = 'none';
+        }
+
+        // Закрытие по клику вне картинки
+        document.getElementById('lightbox').addEventListener('click', function(e) {
+            if (e.target === this) closeLightbox();
+        });
+    </script>
+
+    <footer>
+        <p>© 2026 Основы Здоровья. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>

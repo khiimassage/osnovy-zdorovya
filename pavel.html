@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO -->
+    <title>Павел Васильев — Висцеральный массаж и СПА-программы | Основы Здоровья</title>
+    <meta name="description" content="Павел — мастер с опытом работы в лучших СПА-центрах. Висцеральный массаж по Огулову, классика, антицеллюлитный и спортивный массаж в Новосибирске.">
+    <link rel="icon" type="image/jpeg" href="images/alexander.jpg">
+
+    <!-- Шрифты -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --base-sand: #E8DCC8;
+            --base-greige: #D6CEC3;
+            --primary-terra: #C05A3E;
+            --primary-brown: #A06B4A;
+            --accent-olive: #6B7C4F;
+            --highlight-black: #2C2C2C;
+            --text-dark: #3A3A3A;
+            --text-light: #FFFFFF;
+            --bg-light: #F9F7F2;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            color: var(--highlight-black);
+        }
+
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+
+        /* Шапка страницы */
+        .header {
+            background-color: var(--base-sand);
+            padding: 15px 20px;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 30px;
+        }
+        
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0;
+        }
+
+        .back-link {
+            color: var(--primary-brown);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            transition: color 0.3s;
+        }
+
+        .back-link:hover { color: var(--primary-terra); }
+
+        /* Блок специалиста */
+        .specialist-hero {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+            margin-bottom: 40px;
+        }
+
+        .specialist-photo {
+            flex: 0 0 300px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+        }
+
+        .specialist-photo img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .specialist-info { flex: 1; }
+
+        .specialist-info h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: var(--primary-brown);
+        }
+
+        .specialist-info .specialty {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--accent-olive);
+            margin-bottom: 20px;
+        }
+
+        .quote {
+            font-style: italic;
+            border-left: 3px solid var(--primary-terra);
+            padding-left: 15px;
+            margin: 20px 0;
+            color: #555;
+            font-size: 0.95rem;
+        }
+
+        section { margin-bottom: 40px; }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--primary-brown);
+            border-bottom: 1px solid var(--base-greige);
+            padding-bottom: 5px;
+        }
+
+        ul { list-style: none; }
+        ul li { padding: 6px 0; position: relative; padding-left: 20px; }
+        ul li::before {
+            content: "•";
+            color: var(--accent-olive);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Таблица цен */
+        .price-table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 0.95rem; }
+        .price-table th, .price-table td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid var(--base-greige);
+        }
+        .price-table th { background-color: var(--base-sand); font-weight: 600; }
+        
+        /* Форма */
+        .form-block {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+            margin-top: 20px;
+        }
+
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: 600; font-size: 0.95rem; }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--base-greige);
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+        }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-olive);
+        }
+        .form-group textarea { resize: vertical; min-height: 80px; }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-terra);
+            color: var(--text-light);
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.3s;
+        }
+        .btn:hover { background-color: var(--primary-brown); }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.85rem;
+            color: #999;
+            background-color: var(--base-greige);
+            margin-top: 40px;
+            border-radius: 20px 20px 0 0;
+        }
+
+        @media (max-width: 700px) {
+            .specialist-hero { flex-direction: column; align-items: center; text-align: center; }
+            .specialist-photo { flex: none; width: 100%; max-width: 300px; }
+            .quote { text-align: left; }
+            ul li { text-align: left; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Шапка -->
+    <div class="header">
+        <div class="container">
+            <a href="index.html" class="back-link">← На главную</a>
+            <span style="font-family: 'Playfair Display'; font-weight: 700; color: var(--primary-brown);">Основы Здоровья</span>
+        </div>
+    </div>
+
+    <div class="container">
+        
+        <!-- Блок о специалисте -->
+        <div class="specialist-hero">
+            <div class="specialist-photo">
+                <img src="images/pavel.jpg" alt="Павел — специалист по висцеральному массажу">
+            </div>
+            <div class="specialist-info">
+                <h1>Павел</h1>
+                <p class="specialty">Висцеральный массаж • СПА-программы • Классика</p>
+                <p>Мастер с опытом работы в лучших СПА-центрах Алтая, Крыма и Москвы. Специализируется на висцеральном массаже по методу Огулова, глубокой проработке тела и авторских СПА-программах.</p>
+                
+                <div class="quote">
+                    «Я не просто механически разминаю мышцы, я чувствую их структуру, знаю, где затаилось напряжение, и точно воздействую на нужные точки. Каждое мое движение осознанно и выверено. Создаю ту самую атмосферу, в которой тело само "отпускает" все лишнее».
+                </div>
+            </div>
+        </div>
+
+        <!-- Образование -->
+        <section>
+            <h2>Образование</h2>
+            <ul>
+                <li>Центр «Amiram» (Алтай, 2016–2018) — полный курс массажиста (школа Анны Флёр).</li>
+                <li>Школа массажа доктора Войтенко И.И. (Барнаул, 2020).</li>
+                <li>Центр медицинского массажа «КУПАВА» (Новосибирск, 2021).</li>
+                <li>Центр «Предтеча» (Москва, 2023) — висцеральный массаж по методу А.Т. Огулова.</li>
+                <li>Ассоциация WHIEDA (Москва, 2025) — аппарат БЭМ Magic Foherb.</li>
+            </ul>
+        </section>
+
+        <!-- Опыт -->
+        <section>
+            <h2>Опыт работы</h2>
+            <p>Горный Алтай, Крым, Новосибирск (Термальный центр «Мира Термы», «Фабрика Красоты и Здоровья»), Москва (СПА-клиника «Коперник», Golden Five).</p>
+        </section>
+
+        <!-- Результат -->
+        <section>
+            <h2>Результат сеанса</h2>
+            <ul>
+                <li>Уходит мышечное напряжение и хроническая усталость.</li>
+                <li>Восстанавливается кровообращение и лимфоток.</li>
+                <li>Возвращается легкость движений и гибкость суставов.</li>
+                <li>Улучшается сон и общее самочувствие.</li>
+            </ul>
+        </section>
+
+        <!-- Прайс -->
+        <section>
+            <h2>Услуги и цены</h2>
+            <table class="price-table">
+                <thead>
+                    <tr>
+                        <th>Услуга</th>
+                        <th>Время</th>
+                        <th>Цена</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Висцеральный массаж живота (Огулов)</td><td>45 мин</td><td>3 000 ₽</td></tr>
+                    <tr><td>Общий массаж всего тела</td><td>60 мин</td><td>3 000 ₽</td></tr>
+                    <tr><td>Общий массаж (+голова, +стопы)</td><td>90 мин</td><td>5 000 ₽</td></tr>
+                    <tr><td>Авторский массаж всего тела</td><td>120 мин</td><td>7 000 ₽</td></tr>
+                    <tr><td>Классический массаж тела</td><td>60 мин</td><td>2 700 ₽</td></tr>
+                    <tr><td>Спортивный массаж</td><td>75 мин</td><td>3 500 ₽</td></tr>
+                    <tr><td>Лимфодренажный массаж</td><td>60 мин</td><td>3 000 ₽</td></tr>
+                    <tr><td>Расслабляющий массаж</td><td>60 мин</td><td>2 400 ₽</td></tr>
+                    <tr><td>Массаж спины</td><td>30 мин</td><td>2 000 ₽</td></tr>
+                    <tr><td>Антицеллюлитный массаж</td><td>30–60 мин</td><td>от 2 000 ₽</td></tr>
+                    <tr><td>Массаж ШВЗ + головы</td><td>45 мин</td><td>1 900 ₽</td></tr>
+                    <tr><td>Массаж лица и головы (микс)</td><td>30 мин</td><td>1 000 ₽</td></tr>
+                    <tr><td>Омолаживающий массаж лица</td><td>60 мин</td><td>1 600 ₽</td></tr>
+                    <tr><td>Детский массаж (5–14 лет)</td><td>45 мин</td><td>2 000 ₽</td></tr>
+                    <tr><td>Баночный массаж</td><td>30 мин</td><td>1 500 ₽</td></tr>
+                    <tr><td>Медовый массаж</td><td>60 мин</td><td>3 500 ₽</td></tr>
+                    <tr><td>Массаж ГУАША</td><td>—</td><td>от 1 500 ₽</td></tr>
+                    <tr><td>Аппаратный массаж БЭМ</td><td>—</td><td>от 1 000 ₽</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Форма записи (ОБЩАЯ) -->
+        <section class="form-block">
+            <h2 style="border: none; margin-bottom: 10px;">Записаться к Павлу</h2>
+            <p style="margin-bottom: 20px; font-size: 0.95rem;">Оставьте заявку, и я свяжусь с вами для подтверждения.</p>
+            
+            <!-- Форма отправляет на ТВОЮ общую почту (Formspree xeaojpww) -->
+            <form action="https://formspree.io/f/xeaojpww" method="POST">
+                
+                <div class="form-group">
+                    <label for="name">Ваше имя *</label>
+                    <input type="text" id="name" name="name" required placeholder="Как к вам обращаться">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Телефон *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+7 (___) ___-__-__">
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Интересующая услуга</label>
+                    <select id="service" name="service">
+                        <option value="">Выберите вариант</option>
+                        <option value="Висцеральный массаж">Висцеральный массаж</option>
+                        <option value="Общий массаж">Общий массаж</option>
+                        <option value="Спортивный массаж">Спортивный массаж</option>
+                        <option value="Лимфодренажный массаж">Лимфодренажный массаж</option>
+                        <option value="Другое">Другое / Проконсультироваться</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="comment">Комментарий (необязательно)</label>
+                    <textarea id="comment" name="comment" placeholder="Опишите ваш запрос или удобное время"></textarea>
+                </div>
+
+                <button type="submit" class="btn">Отправить заявку</button>
+            </form>
+            <p style="font-size: 0.8rem; color: #999; margin-top: 10px; text-align: center;">
+                Нажимая кнопку, вы соглашаетесь на обработку персональных данных.
+            </p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Основы Здоровья. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
